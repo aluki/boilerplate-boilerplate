@@ -25,7 +25,7 @@ hooks:
       args:
         - mise.toml.BOILERPLATE
         - mise.toml
-    - dir: "{{ outputFolder }}"
+    - dir: "{{ "{{ outputFolder }}" }}"
       command: mv
       args:
         - .pre-commit-config.yaml.BOILERPLATE
